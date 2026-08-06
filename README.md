@@ -4,10 +4,9 @@
 
 ## About Me
 
-- 📊 Interested in Data Analytics & Business Intelligence
-- 🚚 Passionate about Supply Chain & Logistics
-- 🤖 Learning Machine Learning and Artificial Intelligence
-- 📍 Istanbul, Türkiye
+- 📊 Data Analytics & Business Analytics
+- 🚚 Supply Chain & Logistics
+- 🤖 Machine Learning and Artificial Intelligence
 
 ## Technologies
 
